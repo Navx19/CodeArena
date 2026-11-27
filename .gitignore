@@ -1,0 +1,38 @@
+# Visual Studio and local IDE settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build, publish, and package output
+**/bin/
+**/obj/
+artifacts/
+publish/
+packages/
+*.nupkg
+*.snupkg
+
+# Local credentials, databases, and diagnostic files
+.env
+.env.*
+!.env.example
+appsettings.local.json
+DatabaseConfig.local.*
+*.pfx
+*.p12
+*.wallet
+*.db
+*.sqlite
+*.dmp
+*.log
+*.bak
+*.tmp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
